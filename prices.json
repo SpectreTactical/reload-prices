@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-29T13:01:36Z",
+ "generated": "2026-11-29T21:31:31Z",
  "currency": "ZAR",
  "items": [
   {
@@ -112,7 +112,7 @@
    "price": 290.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 150,
    "history": [
@@ -307,7 +307,7 @@
    "price": 280.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -473,7 +473,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 100,
    "history": [
     {
@@ -662,7 +662,7 @@
    "price": 275.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -829,7 +829,7 @@
    "price": 395.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -1060,7 +1060,7 @@
    "price": 1360.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -1224,7 +1224,7 @@
    "price": 2220.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 1000,
    "history": [
@@ -1384,7 +1384,7 @@
    "price": 270.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -1540,7 +1540,7 @@
    "price": 350.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -1758,7 +1758,7 @@
    "price": 395.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -1896,7 +1896,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 454,
    "sizeGrams": 454,
    "sizeSource": "product name",
@@ -2062,7 +2062,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 454,
    "sizeGrams": 454,
    "sizeSource": "product name",
@@ -2228,7 +2228,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 454,
    "sizeGrams": 454,
    "sizeSource": "product name",
@@ -2394,7 +2394,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 500,
    "sizeGrams": 500,
    "sizeSource": "product name",
@@ -2560,7 +2560,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 500,
    "sizeGrams": 500,
    "sizeSource": "product name",
@@ -2726,7 +2726,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 500,
    "sizeGrams": 500,
    "sizeSource": "product name",
@@ -3346,7 +3346,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 500,
    "sizeGrams": 500,
    "sizeSource": "product name",
@@ -3512,7 +3512,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 500,
    "sizeGrams": 500,
    "sizeSource": "product name",
@@ -3677,7 +3677,7 @@
    "price": 1250.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -3838,7 +3838,7 @@
    "price": 1200.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -3999,7 +3999,7 @@
    "price": 1250.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -4160,7 +4160,7 @@
    "price": 1500.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 500,
@@ -4321,7 +4321,7 @@
    "price": 1500.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-11-29T13:01:36Z",
+   "checked": "2026-11-29T21:31:31Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 500,
@@ -4481,7 +4481,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -4641,7 +4641,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -4801,7 +4801,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -4961,7 +4961,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -5121,7 +5121,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -5281,7 +5281,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -5441,7 +5441,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 1000,
    "history": [
     {
@@ -5601,7 +5601,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -5761,7 +5761,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -5921,7 +5921,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -6082,7 +6082,7 @@
    "inStock": false,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -6243,7 +6243,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -6404,7 +6404,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-11-29T13:01:36Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
