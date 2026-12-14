@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T04:44:35Z",
+ "generated": "2026-12-14T20:32:00Z",
  "currency": "ZAR",
  "items": [
   {
@@ -112,7 +112,7 @@
    "price": 290.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 150,
    "history": [
@@ -382,7 +382,7 @@
    "price": 280.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -622,7 +622,7 @@
    "price": 130.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -887,7 +887,7 @@
    "price": 275.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -1129,7 +1129,7 @@
    "price": 395.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -1435,7 +1435,7 @@
    "price": 1360.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -1669,14 +1669,14 @@
    "packSize": 1000,
    "unit": "pieces",
    "caliber": null,
-   "name": "FRONTIER CMJ 9MMP 124GR RN (1000)",
+   "name": "FRONTIER CMJ 9MMP 124GR RN (1000) \u2013 Zimbi",
    "url": "https://zimbi.co.za/product/frontier-cmj-9mmp-124gr/",
    "price": 2220.0,
-   "inStock": true,
+   "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
-   "detectedPack": 1000,
+   "detectedPack": null,
    "history": [
     {
      "d": "2026-11-02",
@@ -1891,7 +1891,7 @@
     {
      "d": "2026-12-14",
      "p": 2220.0,
-     "s": true
+     "s": false
     }
    ]
   },
@@ -1910,7 +1910,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "history": [
     {
@@ -2141,7 +2141,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": 50,
    "history": [
     {
@@ -2433,7 +2433,7 @@
    "price": 395.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -2645,7 +2645,7 @@
    "price": 1099.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 454,
    "sizeGrams": 454,
@@ -2886,7 +2886,7 @@
    "price": 1349.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 454,
    "sizeGrams": 454,
@@ -3127,7 +3127,7 @@
    "price": 1149.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 454,
    "sizeGrams": 454,
@@ -3368,7 +3368,7 @@
    "price": 749.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -3609,7 +3609,7 @@
    "price": 649.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -3850,7 +3850,7 @@
    "price": 1449.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -4545,7 +4545,7 @@
    "price": 1293.67,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -4786,7 +4786,7 @@
    "price": 1293.67,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -5028,7 +5028,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "sizeGrams": 454,
    "sizeSource": "declared",
@@ -5264,7 +5264,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "sizeGrams": 454,
    "sizeSource": "declared",
@@ -5500,7 +5500,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "sizeGrams": 454,
    "sizeSource": "declared",
@@ -5736,7 +5736,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "sizeGrams": 500,
    "sizeSource": "declared",
@@ -5972,7 +5972,7 @@
    "inStock": true,
    "currency": "ZAR",
    "checked": "2026-12-14T04:44:35Z",
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "detectedPack": null,
    "sizeGrams": 500,
    "sizeSource": "declared",
@@ -6202,10 +6202,10 @@
    "caliber": null,
    "name": "CCI SMALL PISTOL PRIMER 500 1000 COUNT RELIABLE IGNITION FOR PISTOL RELOADING",
    "url": "https://safarioutdoor.co.za/primers-small-pistol-cci-500-1000",
-   "price": 2199.0,
+   "price": 1999.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -6421,7 +6421,7 @@
     },
     {
      "d": "2026-12-14",
-     "p": 2199.0,
+     "p": 1999.0,
      "s": true
     }
    ]
@@ -6440,7 +6440,7 @@
    "price": 279.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -6842,10 +6842,10 @@
    "caliber": null,
    "name": "FIOCCHI SMALL PISTOL PRIMER 1500 PACK RELOADING PRIMERS FOR IPSC & SPORT SHOOTING",
    "url": "https://safarioutdoor.co.za/primers-small-pistol-fiocchi-1500",
-   "price": 2699.0,
+   "price": 2299.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -7061,7 +7061,7 @@
     },
     {
      "d": "2026-12-14",
-     "p": 2699.0,
+     "p": 2299.0,
      "s": false
     }
    ]
@@ -7080,7 +7080,7 @@
    "price": 319.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -7315,7 +7315,7 @@
    "price": 2599.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -7550,7 +7550,7 @@
    "price": 2399.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": 1000,
    "history": [
@@ -7785,7 +7785,7 @@
    "price": 1599.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8020,7 +8020,7 @@
    "price": 459.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8255,7 +8255,7 @@
    "price": 1899.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8491,7 +8491,7 @@
    "price": 419.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8724,10 +8724,10 @@
    "benchmark": true,
    "name": "MAGTECH 9MM LUGER 115GR FMJ HANDGUN AMMUNITION STANDARD PRESSURE (50/BOX)",
    "url": "https://safarioutdoor.co.za/ammo-9mm-luger-115gr-magtech-fmj-50",
-   "price": 339.0,
+   "price": 319.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8943,7 +8943,7 @@
     },
     {
      "d": "2026-12-14",
-     "p": 339.0,
+     "p": 319.0,
      "s": true
     }
    ]
@@ -8963,7 +8963,7 @@
    "price": 319.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-14T04:44:35Z",
+   "checked": "2026-12-14T20:32:00Z",
    "error": null,
    "detectedPack": null,
    "history": [
