@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-31T20:44:50Z",
+ "generated": "2027-01-01T12:17:16Z",
  "currency": "ZAR",
  "items": [
   {
@@ -112,7 +112,7 @@
    "price": 290.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 150,
    "history": [
@@ -390,6 +390,11 @@
      "d": "2026-12-31",
      "p": 290.0,
      "s": false
+    },
+    {
+     "d": "2027-01-01",
+     "p": 290.0,
+     "s": false
     }
    ]
   },
@@ -467,7 +472,7 @@
    "price": 280.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -745,6 +750,11 @@
      "d": "2026-12-31",
      "p": 280.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 280.0,
+     "s": true
     }
    ]
   },
@@ -792,7 +802,7 @@
    "price": 130.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -1095,6 +1105,11 @@
      "d": "2026-12-31",
      "p": 130.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 130.0,
+     "s": true
     }
    ]
   },
@@ -1142,7 +1157,7 @@
    "price": 275.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 100,
    "history": [
@@ -1420,6 +1435,11 @@
      "d": "2026-12-31",
      "p": 275.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 275.0,
+     "s": true
     }
    ]
   },
@@ -1469,7 +1489,7 @@
    "price": 395.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -1747,6 +1767,11 @@
      "d": "2026-12-31",
      "p": 395.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 395.0,
+     "s": true
     }
    ]
   },
@@ -1860,7 +1885,7 @@
    "price": 1360.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -2167,6 +2192,11 @@
      "d": "2026-12-31",
      "p": 1360.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1360.0,
+     "s": true
     }
    ]
   },
@@ -2184,7 +2214,7 @@
    "price": 2220.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 1000,
    "history": [
@@ -2487,6 +2517,11 @@
      "d": "2026-12-31",
      "p": 2220.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 2220.0,
+     "s": true
     }
    ]
   },
@@ -2504,7 +2539,7 @@
    "price": 270.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -2797,6 +2832,11 @@
      "d": "2026-12-31",
      "p": 270.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 270.0,
+     "s": true
     }
    ]
   },
@@ -2815,7 +2855,7 @@
    "price": 350.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -3108,6 +3148,11 @@
      "d": "2026-12-31",
      "p": 350.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 350.0,
+     "s": true
     }
    ]
   },
@@ -3188,7 +3233,7 @@
    "price": 395.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 50,
    "history": [
@@ -3466,6 +3511,11 @@
      "d": "2026-12-31",
      "p": 395.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 395.0,
+     "s": true
     }
    ]
   },
@@ -3485,7 +3535,7 @@
    "price": 1099.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 454,
    "sizeGrams": 454,
@@ -3792,6 +3842,11 @@
      "d": "2026-12-31",
      "p": 1099.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1099.0,
+     "s": true
     }
    ]
   },
@@ -3811,7 +3866,7 @@
    "price": 1349.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 454,
    "sizeGrams": 454,
@@ -4118,6 +4173,11 @@
      "d": "2026-12-31",
      "p": 1349.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1349.0,
+     "s": true
     }
    ]
   },
@@ -4137,7 +4197,7 @@
    "price": 1149.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 454,
    "sizeGrams": 454,
@@ -4444,6 +4504,11 @@
      "d": "2026-12-31",
      "p": 1149.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1149.0,
+     "s": true
     }
    ]
   },
@@ -4463,7 +4528,7 @@
    "price": 749.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -4770,6 +4835,11 @@
      "d": "2026-12-31",
      "p": 749.0,
      "s": false
+    },
+    {
+     "d": "2027-01-01",
+     "p": 749.0,
+     "s": false
     }
    ]
   },
@@ -4789,7 +4859,7 @@
    "price": 649.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -5096,6 +5166,11 @@
      "d": "2026-12-31",
      "p": 649.0,
      "s": false
+    },
+    {
+     "d": "2027-01-01",
+     "p": 649.0,
+     "s": false
     }
    ]
   },
@@ -5115,7 +5190,7 @@
    "price": 1449.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -5420,6 +5495,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 1449.0,
+     "s": false
+    },
+    {
+     "d": "2027-01-01",
      "p": 1449.0,
      "s": false
     }
@@ -5895,7 +5975,7 @@
    "price": 1293.67,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -6200,6 +6280,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 1293.67,
+     "s": false
+    },
+    {
+     "d": "2027-01-01",
      "p": 1293.67,
      "s": false
     }
@@ -6221,7 +6306,7 @@
    "price": 1293.67,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 500,
    "sizeGrams": 500,
@@ -6528,6 +6613,11 @@
      "d": "2026-12-31",
      "p": 1293.67,
      "s": false
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1293.67,
+     "s": false
     }
    ]
   },
@@ -6547,7 +6637,7 @@
    "price": 1250.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -6844,6 +6934,11 @@
      "d": "2026-12-31",
      "p": 1250.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1250.0,
+     "s": true
     }
    ]
   },
@@ -6863,7 +6958,7 @@
    "price": 1200.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -7160,6 +7255,11 @@
      "d": "2026-12-31",
      "p": 1200.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1200.0,
+     "s": true
     }
    ]
   },
@@ -7179,7 +7279,7 @@
    "price": 1250.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 454,
@@ -7476,6 +7576,11 @@
      "d": "2026-12-31",
      "p": 1250.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1250.0,
+     "s": true
     }
    ]
   },
@@ -7495,7 +7600,7 @@
    "price": 1500.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 500,
@@ -7790,6 +7895,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 1500.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 1500.0,
      "s": true
     }
@@ -7811,7 +7921,7 @@
    "price": 1500.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "sizeGrams": 500,
@@ -8108,6 +8218,11 @@
      "d": "2026-12-31",
      "p": 1500.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1500.0,
+     "s": true
     }
    ]
   },
@@ -8122,10 +8237,10 @@
    "caliber": null,
    "name": "CCI SMALL PISTOL PRIMER 500 1000 COUNT RELIABLE IGNITION FOR PISTOL RELOADING",
    "url": "https://safarioutdoor.co.za/primers-small-pistol-cci-500-1000",
-   "price": 1999.0,
+   "price": 2199.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8427,6 +8542,11 @@
     {
      "d": "2026-12-31",
      "p": 1999.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 2199.0,
      "s": true
     }
    ]
@@ -8445,7 +8565,7 @@
    "price": 279.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -8746,6 +8866,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 279.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 279.0,
      "s": true
     }
@@ -8932,10 +9057,10 @@
    "caliber": null,
    "name": "FIOCCHI SMALL PISTOL PRIMER 1500 PACK RELOADING PRIMERS FOR IPSC & SPORT SHOOTING",
    "url": "https://safarioutdoor.co.za/primers-small-pistol-fiocchi-1500",
-   "price": 2299.0,
+   "price": 2699.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -9237,6 +9362,11 @@
     {
      "d": "2026-12-31",
      "p": 2299.0,
+     "s": false
+    },
+    {
+     "d": "2027-01-01",
+     "p": 2699.0,
      "s": false
     }
    ]
@@ -9255,7 +9385,7 @@
    "price": 319.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -9556,6 +9686,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 319.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 319.0,
      "s": true
     }
@@ -9575,7 +9710,7 @@
    "price": 2599.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -9878,6 +10013,11 @@
      "d": "2026-12-31",
      "p": 2599.0,
      "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 2599.0,
+     "s": true
     }
    ]
   },
@@ -9895,7 +10035,7 @@
    "price": 2399.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": 1000,
    "history": [
@@ -10198,6 +10338,11 @@
      "d": "2026-12-31",
      "p": 2399.0,
      "s": false
+    },
+    {
+     "d": "2027-01-01",
+     "p": 2399.0,
+     "s": false
     }
    ]
   },
@@ -10215,7 +10360,7 @@
    "price": 1599.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -10516,6 +10661,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 1599.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 1599.0,
      "s": true
     }
@@ -10535,7 +10685,7 @@
    "price": 459.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -10836,6 +10986,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 459.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 459.0,
      "s": true
     }
@@ -10855,7 +11010,7 @@
    "price": 1899.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -11156,6 +11311,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 1899.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 1899.0,
      "s": true
     }
@@ -11176,7 +11336,7 @@
    "price": 419.0,
    "inStock": false,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -11477,6 +11637,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 419.0,
+     "s": false
+    },
+    {
+     "d": "2027-01-01",
      "p": 419.0,
      "s": false
     }
@@ -11494,10 +11659,10 @@
    "benchmark": true,
    "name": "MAGTECH 9MM LUGER 115GR FMJ HANDGUN AMMUNITION STANDARD PRESSURE (50/BOX)",
    "url": "https://safarioutdoor.co.za/ammo-9mm-luger-115gr-magtech-fmj-50",
-   "price": 319.0,
+   "price": 339.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -11799,6 +11964,11 @@
     {
      "d": "2026-12-31",
      "p": 319.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
+     "p": 339.0,
      "s": true
     }
    ]
@@ -11818,7 +11988,7 @@
    "price": 319.0,
    "inStock": true,
    "currency": "ZAR",
-   "checked": "2026-12-31T20:44:50Z",
+   "checked": "2027-01-01T12:17:16Z",
    "error": null,
    "detectedPack": null,
    "history": [
@@ -12119,6 +12289,11 @@
     },
     {
      "d": "2026-12-31",
+     "p": 319.0,
+     "s": true
+    },
+    {
+     "d": "2027-01-01",
      "p": 319.0,
      "s": true
     }
